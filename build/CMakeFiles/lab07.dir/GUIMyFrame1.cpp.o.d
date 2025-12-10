@@ -294,4 +294,13 @@ CMakeFiles/lab07.dir/GUIMyFrame1.cpp.o: \
  /usr/include/wx-3.0/wx/atomic.h /usr/include/wx-3.0/wx/gtk/dialog.h \
  /usr/include/wx-3.0/wx/stockitem.h \
  /usr/include/wx-3.0/wx/generic/msgdlgg.h \
- /usr/include/wx-3.0/wx/gtk/msgdlg.h
+ /usr/include/wx-3.0/wx/gtk/msgdlg.h /usr/include/c++/11/iostream \
+ /usr/include/c++/11/ostream /usr/include/c++/11/ios \
+ /usr/include/c++/11/bits/basic_ios.h \
+ /usr/include/c++/11/bits/locale_facets.h /usr/include/c++/11/cwctype \
+ /usr/include/x86_64-linux-gnu/c++/11/bits/ctype_base.h \
+ /usr/include/x86_64-linux-gnu/c++/11/bits/ctype_inline.h \
+ /usr/include/c++/11/bits/locale_facets.tcc \
+ /usr/include/c++/11/bits/basic_ios.tcc \
+ /usr/include/c++/11/bits/ostream.tcc /usr/include/c++/11/istream \
+ /usr/include/c++/11/bits/istream.tcc
