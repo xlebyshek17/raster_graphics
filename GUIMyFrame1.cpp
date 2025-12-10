@@ -92,7 +92,7 @@ void GUIMyFrame1::m_b_prewitt_click( wxCommandEvent& event )
     // TO DO: Pionowa maska Prewitta
     Img_Cpy = Img_Org.Copy();
     
-    unsigned char* src = Img_Cpy.GetData();
+    unsigned char* src = Img_Org.GetData();
     unsigned char* dst = Img_Cpy.GetData();
     int w = Img_Org.GetWidth();
     int h = Img_Org.GetHeight();
