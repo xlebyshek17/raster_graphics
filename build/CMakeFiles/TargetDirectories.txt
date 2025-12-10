@@ -1,0 +1,3 @@
+/home/kridtina/Desktop/biblioteki_graficzne/lab07/build/CMakeFiles/lab07.dir
+/home/kridtina/Desktop/biblioteki_graficzne/lab07/build/CMakeFiles/edit_cache.dir
+/home/kridtina/Desktop/biblioteki_graficzne/lab07/build/CMakeFiles/rebuild_cache.dir
